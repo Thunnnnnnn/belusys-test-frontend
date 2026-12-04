@@ -25,14 +25,6 @@ const features = [
 export default function Home() {
   return (
     <main className="page-shell">
-      <header className="topbar">
-        <Link className="brand" href="/" aria-label="Belusys home">
-          <span className="brand-mark">B</span>
-          <span>belusys</span>
-        </Link>
-        <Tag color="blue">STARTER</Tag>
-      </header>
-
       <section className="hero">
         <p className="eyebrow">YOUR NEXT PROJECT STARTS HERE</p>
         <h1>

@@ -1,6 +1,6 @@
 # Belusys frontend
 
-Next.js App Router starter using TypeScript and Ant Design.
+Next.js App Router starter using TypeScript, Ant Design, and Tailwind CSS.
 
 ## Requirements
 
@@ -26,3 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Ant Design's `AntdRegistry` is configured in `app/layout.tsx` to support
 server-side style rendering with the App Router.
+
+Tailwind CSS utilities are available in application components. Tailwind's
+Preflight reset is intentionally disabled to preserve Ant Design and existing
+global styles.
