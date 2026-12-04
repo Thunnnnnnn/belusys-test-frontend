@@ -17,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="th">
-      <body className="h-screen w-screen">
+      <body>
         <AntdRegistry>
           <header className="topbar">
             <Link className="brand" href="/" aria-label="Belusys home">
@@ -26,9 +26,9 @@ export default function RootLayout({
             </Link>
             <Tag color="blue">STARTER</Tag>
           </header>
-          <div className="flex h-[calc(100vh-88px)]">
+          <div className="flex h-[calc(100vh-88px)] w-full">
             <NavigationMenu />
-            <div className="overflow-auto">
+            <div className="overflow-auto min-w-0 flex-1">
               {children}
             </div>
           </div>

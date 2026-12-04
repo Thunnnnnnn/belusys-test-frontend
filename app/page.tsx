@@ -1,5 +1,4 @@
 import { Button, Card, Space, Tag } from "antd";
-import Link from "next/link";
 
 const features = [
   {
@@ -59,7 +58,7 @@ export default function Home() {
 
       <section className="feature-grid" aria-label="Project features">
         {features.map((feature) => (
-          <Card className="feature-card" key={feature.number} bordered={false}>
+          <Card className="feature-card" key={feature.number} variant={'borderless'}>
             <p className="feature-number">{feature.number}</p>
             <h2>{feature.title}</h2>
             <p className="feature-description">{feature.description}</p>
