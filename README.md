@@ -11,6 +11,7 @@ Next.js App Router starter using TypeScript, Ant Design, and Tailwind CSS.
 
 ```bash
 npm install
+cp .env.example .env
 npm run dev
 ```
 
