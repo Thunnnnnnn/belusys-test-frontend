@@ -1,4 +1,6 @@
-import { Button, Card, Space, Tag } from "antd";
+'use client';
+
+import { Button, Card, Space } from "antd";
 
 const features = [
   {

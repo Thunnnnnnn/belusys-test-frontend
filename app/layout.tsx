@@ -24,7 +24,6 @@ export default function RootLayout({
               <span className="brand-mark">B</span>
               <span>belusys</span>
             </Link>
-            <Tag color="blue">STARTER</Tag>
           </header>
           <div className="flex h-[calc(100vh-88px)] w-full">
             <NavigationMenu />
