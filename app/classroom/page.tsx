@@ -354,6 +354,7 @@ export default function Classroom() {
                             options={gradeLevelOptions}
                             value={inputValue.grade_level_id}
                             onChange={(value) => setInputValue({ ...inputValue, grade_level_id: value })}
+                            placeholder="Select grade level"
                         />
                     </div>
 
@@ -363,6 +364,7 @@ export default function Classroom() {
                             options={teacherOptions}
                             value={inputValue.homeroom_teacher_id}
                             onChange={(value) => setInputValue({ ...inputValue, homeroom_teacher_id: value })}
+                            placeholder="Select homeroom teacher"
                         />
                     </div>
                 </div>
@@ -413,6 +415,7 @@ export default function Classroom() {
                             options={gradeLevelOptions}
                             value={inputValue.grade_level_id}
                             onChange={(value) => setInputValue({ ...inputValue, grade_level_id: value })}
+                            placeholder="Select grade level"
                         />
                     </div>
 
@@ -422,6 +425,7 @@ export default function Classroom() {
                             options={teacherOptions}
                             value={inputValue.homeroom_teacher_id}
                             onChange={(value) => setInputValue({ ...inputValue, homeroom_teacher_id: value })}
+                            placeholder="Select homeroom teacher"
                         />
                     </div>
                 </div>
